@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Videos — loqi.gg</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body class="page">
+  <div class="fixed-controls">
+    <button id="modeBtn" class="pill-btn" type="button" aria-label="Toggle light/dark">
+      <span class="mode-icon" aria-hidden="true"></span>
+    </button>
+    <button id="bubbleBtn" class="pill-btn bubble-icon-btn" type="button" aria-label="Release bubbles"></button>
+  </div>
+
+  <div class="shell" id="shell">
+
+    <header class="panel header">
+      <a class="nav-toggle" href="index.html" aria-label="Home">
+        <span class="home-pentagon" aria-hidden="true"></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <div class="title-wrap">
+        <div class="title"><strong>Loqi.GG</strong><span></span></div>
+      </div>
+
+      <div class="header-icons">
+        <a href="https://www.youtube.com/@LoqiGG" class="icon-btn" aria-label="YouTube"><img src="youtube.png" alt="YouTube"></a>
+        <a href="https://www.twitch.tv/loqigg" class="icon-btn" aria-label="Twitch"><img src="twitch.png" alt="Twitch"></a>
+        <a href="https://www.tiktok.com/@loqi.gg" class="icon-btn" aria-label="TikTok"><img src="tiktok.png" alt="TikTok"></a>
+        <a href="https://discord.com/invite/TZ3J34hXTW" class="icon-btn" aria-label="Discord"><img src="discord.png" alt="Discord"></a>
+      </div>
+    </header>
+
+    <nav class="panel nav" id="nav">
+      <a class="navbtn" href="videos.html">Videos</a>
+      <a class="navbtn" href="schedule.html">Schedule</a>
+      <a class="navbtn" href="posts.html">Guestbook</a>
+      <a class="navbtn" href="store.html">Store</a>
+      <a class="navbtn" href="links.html">My Links</a>
+      <a class="navbtn" href="contact.html">Contact</a>
+    </nav>
+
+    <main class="panel content">
+      <h2 class="section-title">Videos</h2>
+      <p class="section-sub">All platforms in one place.</p>
+
+      <div class="panel" style="margin-top:12px;">
+        <h3 class="section-title">YouTube</h3>
+        <p class="section-sub">Uploads</p>
+        <div class="video-box">
+          <iframe
+            id="ytFrame"
+            title="YouTube Uploads"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:12px;">
+        <h3 class="section-title">Twitch</h3>
+        <p class="section-sub">@loqigg</p>
+        <div class="video-box">
+          <div id="twitch-embed"></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:12px;">
+        <h3 class="section-title">TikTok</h3>
+        <div class="video-box">
+          <blockquote
+            class="tiktok-embed"
+            cite="https://www.tiktok.com/@loqi.gg"
+            data-unique-id="loqi.gg"
+            data-embed-from="embed_page"
+            data-embed-type="creator"
+            style="max-width:780px;min-width:288px;margin:0 auto;"
+          >
+            <section>
+              <a target="_blank" rel="noopener" href="https://www.tiktok.com/@loqi.gg?refer=creator_embed">@loqi.gg</a>
+            </section>
+          </blockquote>
+        </div>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR -->
+   
+    <audio id="bubbleSfx" src="sounds/bubble.mp3" preload="auto"></audio>
+    <audio id="bgMusic" src="sounds/backgroundmusic.mp3" preload="auto" loop></audio>
+
+    <footer class="panel music">
+      <div class="music-label">Music</div>
+
+      <div class="music-box">
+        <audio id="bgm" controls preload="auto">
+          <source src="backgroundmusic.mp3" type="audio/mpeg">
+        </audio>
+        <div class="music-note">Autoplay is usually blocked — click play once.</div>
+      </div>
+
+      <div class="music-dock-right" aria-label="Quick apps">
+        <a class="dock-icon" href="paint.html" title="Paint" aria-label="Paint">
+          <img src="paint.png" alt="Paint">
+        </a>
+        <a class="dock-icon" href="solitaire.html" title="Solitaire" aria-label="Solitaire">
+          <img src="solitaire.png" alt="Solitaire">
+        </a>
+        <a class="dock-icon" href="galaga.html" title="Galaga" aria-label="Galaga">
+          <img src="galaga.png" alt="Galaga">
+        </a>
+        <a class="dock-icon" href="pinball.html" title="Pinball" aria-label="Pinball">
+          <img src="pinball.png" alt="Pinball">
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Twitch + TikTok scripts  -->
+  <script src="https://embed.twitch.tv/embed/v1.js"></script>
+  <script>
+    if (window.Twitch && document.getElementById("twitch-embed")) {
+      new Twitch.Embed("twitch-embed", {
+        width: "100%",
+        height: 480,
+        channel: "loqigg",
+        parent: ["loqi.gg", "www.loqi.gg"]
+      });
+    }
+  </script>
+
+  <script async src="https://www.tiktok.com/embed.js"></script>
+</body>
+</html>

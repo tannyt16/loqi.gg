@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>loqi.gg</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body class="home">
+  <!-- FIXED CONTROLS (BOTTOM-LEFT) -->
+  <div class="fixed-controls">
+    <button id="modeBtn" class="pill-btn" type="button" aria-label="Toggle light/dark">
+      <span class="mode-icon" aria-hidden="true"></span>
+    </button>
+    <button id="bubbleBtn" class="pill-btn bubble-icon-btn" type="button" aria-label="Release bubbles"></button>
+  </div>
+
+  <!-- APP SHELL (GRID) -->
+  <div class="shell" id="shell">
+
+    <!-- HEADER -->
+    <header class="panel header">
+      <a class="nav-toggle" href="index.html" aria-label="Home">
+        <span class="home-pentagon" aria-hidden="true"></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <div class="title-wrap">
+        <div class="title">
+          <a class="site-title" href="index.html" data-text="Loqi.GG">Loqi.GG</a>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="header-icons">
+        <a href="https://www.youtube.com/@LoqiGG" class="icon-btn" aria-label="YouTube"><img src="youtube.png" alt="YouTube"></a>
+        <a href="https://www.twitch.tv/loqigg" class="icon-btn" aria-label="Twitch"><img src="twitch.png" alt="Twitch"></a>
+        <a href="https://www.tiktok.com/@loqi.gg" class="icon-btn" aria-label="TikTok"><img src="tiktok.png" alt="TikTok"></a>
+        <a href="https://discord.com/invite/TZ3J34hXTW" class="icon-btn" aria-label="Discord"><img src="discord.png" alt="Discord"></a>
+      </div>
+    </header>
+
+    <!-- LEFT NAV -->
+    <nav class="panel nav" id="nav">
+      <button class="navbtn" data-page="videos">Videos</button>
+      <button class="navbtn" data-page="schedule">Schedule</button>
+      <button class="navbtn" data-page="posts">Guestbook</button>
+      <button class="navbtn" data-page="store">Store</button>
+      <button class="navbtn" data-page="links">My Links</button>
+      <button class="navbtn" data-page="contact">Contact</button>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="panel content">
+      <h2 class="section-title">New uploads, streams, and highlights</h2>
+
+      <div class="video-box">
+        <iframe
+          id="ytFrame"
+          title="Latest YouTube Upload"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR: NON-CLICKABLE NOTE BOX -->
+    <aside class="panel side">
+      <div class="side-note">
+        <div class="side-note-title">Loqi.GG</div>
+        <div class="side-note-body">
+          Welcome to my website!!!!
+          
+          
+        </div>
+      </div>
+    </aside>
+
+    <!-- SFX -->
+    <audio id="bubbleSfx" src="sounds/bubble.mp3" preload="auto"></audio>
+    <audio id="bgMusic" src="sounds/backgroundmusic.mp3" preload="auto" loop></audio>
+
+    <!-- FOOTER MUSIC BAR (PLAYER + RIGHT-SIDE SQUARE ICON BUTTONS) -->
+    <footer class="panel music">
+      <div class="music-label"></div>
+
+      <div class="music-box">
+        <audio id="bgm" controls preload="auto">
+          <source src="backgroundmusic.mp3" type="audio/mpeg">
+        </audio>
+        <div class="music-note">Autoplay is usually blocked — click play once.</div>
+      </div>
+      
+
+      
+<!-- hitwebcounter Code START -->
+<a href="https://www.hitwebcounter.com/" target="_blank">
+<img src="https://hitwebcounter.com/counter/counter.php?page=21476475&style=0024&nbdigits=7&type=ip&initCount=0420" title="Free Tools" Alt="Free Tools"   border="0" /></a>        
+
+      <!-- RIGHT-SIDE ICONS  -->
+      <div class="music-dock-right" aria-label="Quick apps">
+        <a class="dock-icon" href="paint.html" title="Paint" aria-label="Paint">
+          <img src="paint.png" alt="Paint">
+        </a>
+        <a class="dock-icon" href="solitaire.html" title="Solitaire" aria-label="Solitaire">
+          <img src="solitaire.png" alt="Solitaire">
+        </a>
+        <a class="dock-icon" href="galaga.html" title="Galaga" aria-label="Galaga">
+          <img src="galaga.png" alt="Galaga">
+        </a>
+        <a class="dock-icon" href="pinball.html" title="Pinball" aria-label="Pinball">
+          <img src="pinball.png" alt="Pinball">
+        </a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

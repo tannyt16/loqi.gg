@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Schedule — loqi.gg</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+
+  <style>
+    /* super invisible secret click target */
+    .secret-dkc{
+      position: fixed;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      z-index: 99999;
+      background: transparent;
+      border: 0;
+      opacity: 0;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body class="page">
+
+  <!-- invisible button linking to dkc.html -->
+  <a href="dkc.html" class="secret-dkc" aria-label="Secret game"></a>
+
+  <div class="fixed-controls">
+    <button id="modeBtn" class="pill-btn" type="button" aria-label="Toggle light/dark">
+      <span class="mode-icon" aria-hidden="true"></span>
+    </button>
+    <button id="bubbleBtn" class="pill-btn bubble-icon-btn" type="button" aria-label="Release bubbles"></button>
+  </div>
+
+  <div class="shell" id="shell">
+    <header class="panel header">
+      <a class="nav-toggle" href="index.html" aria-label="Home">
+        <span class="home-pentagon" aria-hidden="true"></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <div class="title-wrap">
+        <div class="title"><strong>Loqi.GG</strong><span></span></div>
+      </div>
+
+      <div class="header-icons">
+        <a href="https://www.youtube.com/@LoqiGG" class="icon-btn" aria-label="YouTube"><img src="youtube.png" alt="YouTube"></a>
+        <a href="https://www.twitch.tv/loqigg" class="icon-btn" aria-label="Twitch"><img src="twitch.png" alt="Twitch"></a>
+        <a href="https://www.tiktok.com/@loqi.gg" class="icon-btn" aria-label="TikTok"><img src="tiktok.png" alt="TikTok"></a>
+        <a href="https://discord.com/invite/TZ3J34hXTW" class="icon-btn" aria-label="Discord"><img src="discord.png" alt="Discord"></a>
+      </div>
+    </header>
+
+    <nav class="panel nav" id="nav">
+      <a class="navbtn" href="videos.html">Videos</a>
+      <a class="navbtn" href="schedule.html">Schedule</a>
+      <a class="navbtn" href="posts.html">Guestbook</a>
+      <a class="navbtn" href="store.html">Store</a>
+      <a class="navbtn" href="links.html">My Links</a>
+      <a class="navbtn" href="contact.html">Contact</a>
+    </nav>
+
+    <main class="panel content">
+      <h2 class="section-title">Schedule</h2>
+
+      <div class="panel" style="margin-top:12px;">
+        <div style="font-weight:900; margin-bottom:8px;">Tuesdays, Thursdays and Sundays</div>
+        <div style="border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,0.35);">
+          <iframe
+            title="Calendar"
+            src="https://calendar.google.com/calendar/embed?src=205447acc802981fe933fec1878299575cf9124f73e22c336026e6f34508c57e%40group.calendar.google.com&ctz=America%2FChicago"
+            style="width:100%; height:520px; border:0; background: rgba(255,255,255,0.65);"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </main>
+
+    <aside class="panel side">
+      <div class="side-note">
+        <div class="side-note-title"></div>
+        <div class="side-note-body">
+          Live on Tues/Thurs/Sun usually around 8PM CST.
+          Check out any event updates here.
+        </div>
+      </div>
+    </aside>
+
+    <audio id="bubbleSfx" src="sounds/bubble.mp3" preload="auto"></audio>
+    <audio id="bgMusic" src="sounds/backgroundmusic.mp3" preload="auto" loop></audio>
+
+    <footer class="panel music">
+      <div class="music-label">Music</div>
+
+      <div class="music-box">
+        <audio id="bgm" controls preload="auto">
+          <source src="backgroundmusic.mp3" type="audio/mpeg">
+        </audio>
+        <div class="music-note">Autoplay is usually blocked — click play once.</div>
+      </div>
+
+      <div class="music-dock-right" aria-label="Quick apps">
+        <a class="dock-icon" href="paint.html" title="Paint" aria-label="Paint">
+          <img src="paint.png" alt="Paint">
+        </a>
+        <a class="dock-icon" href="solitaire.html" title="Solitaire" aria-label="Solitaire">
+          <img src="solitaire.png" alt="Solitaire">
+        </a>
+        <a class="dock-icon" href="galaga.html" title="Galaga" aria-label="Galaga">
+          <img src="galaga.png" alt="Galaga">
+        </a>
+        <a class="dock-icon" href="pinball.html" title="Pinball" aria-label="Pinball">
+          <img src="pinball.png" alt="Pinball">
+        </a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
